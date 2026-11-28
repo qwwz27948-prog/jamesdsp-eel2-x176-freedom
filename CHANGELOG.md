@@ -2,6 +2,13 @@
 
 This file records public repository releases and changes visible to repository users. It is not a replacement for the project's internal review logs.
 
+## 2026-11-28 — Repository maintenance: script header URL audit
+
+- Audited the repository URL in the `X176_Freedom.eel` header comment: it references the repository's previous name (`DSP-EEL2-EQ-`).
+- Verified that GitHub automatically redirects the old name (HTTP 301) to this repository (`jamesdsp-eel2-x176-freedom`), so header links still resolve for readers.
+- Updating the header line to the current repository name is deferred to a future script revision, keeping this maintenance change strictly documentation-level. No DSP expressions are affected.
+- No functional change to the script; existing users do not need to re-import.
+
 ## 2026-10-17 — Public snapshot: X176 Freedom 1.8.41 Warm Body v1
 
 - Published the existing X176 Freedom 1.8.41 Warm Body source snapshot as X176_Freedom.eel.
